@@ -1,1 +1,3 @@
-|<img src = "https://user-images.githubusercontent.com/120098382/217582310-73039dc2-ead6-47a8-8c34-52a561a04e36.png" height="1000" width="1200">|
+|Consumables|L(m)|W(m)|T/D(M)|Weight(kg)|Volume(m^3)|Quantity|Total weight(kg)|Total volume(m^3)|Unit embodied energy MJ/KG|Unit emboided energy MJ/m^3|
+|-----------|----|----|------|----------|-----------|--------|----------------|-----------------|--------------------------|---------------------------|
+|Acrylic |0.6|0.005|0.6|1.08|9x10^4|3|3.24|27x10^-4|280|368|
