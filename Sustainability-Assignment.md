@@ -1,13 +1,13 @@
-|SI.NO.|Consumables|L(m)|W(m)|T/D(M)|Weight(kg)|Volume(m^3)|Quantity|Total weight(kg)|Total volume(m^3)|Unit embodied energy MJ/KG|Unit emboided energy MJ/m^3|Total|
+|SI.NO.|Consumables|L(m)|W(m)|T/D(M)|Weight(kg)|Volume(m^3)|Quantity|Total weight(kg)|Total volume(m^3)|Unit embodied energy MJ/KG|Unit emboided energy MJ/m^3|Total Embodied energy|
 |--|-----------|----|----|------|----------|-----------|--------|----------------|-----------------|--------------------------|---------------------------|-------------|
 |1|Acrylic Sheet |0.6|0.005|0.3|1.08|0.0009|3|3.24|0.0027|230|88.4-164.1|0.238|
 |2|Acrylic Sheet|0.3|0.005|0.3|0.54|0.00045|3|1.62|0.00135|230|88.4-164.1|0.119|
 |3|PVC|L=0.15|R=0.032|r=0.03|0.080|0.000058|4|0.322|0.000232|70|93620|21.71|
-|4|Shaft rod|L=0.15|r=0.005|0.09|0.00001178|4|0.36|0.00004712|
-
-
-
-
+|4|Shaft rod|L=0.15|r=0.005|0.09|0.00001178|4|0.36|0.00004712|20-25|-|9|
+|5|Foam Sheet|0.10|0.005|0.24|0.0074|0.0012|1|0.0074|0.0012|85.5| _|0.63|
+|6|L-clamp|-|-|-|0.2|-|45|9|-|56.70|-|510.3|
+|7|Nuts|-|-|-|0.05||90|4.5|-|56.70|-|255.15|
+|8|Total|||||||||||796.697|
 
 
 
