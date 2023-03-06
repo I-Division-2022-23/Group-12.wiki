@@ -8,8 +8,7 @@
 
 ## PROJECT WORKING VIDEO:
 
-https://user-images.githubusercontent.com/120110479/223117546-825d1afd-5938-494e-b7c9-081df4a27185.mp4
-
+ |<img src ="https://user-images.githubusercontent.com/120110479/223117546-825d1afd-5938-494e-b7c9-081df4a27185.mp4"height="500" width="500">|
 
 
 
