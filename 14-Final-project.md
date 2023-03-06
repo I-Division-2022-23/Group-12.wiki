@@ -7,8 +7,10 @@
 |<img src="https://user-images.githubusercontent.com/120098382/222395406-a18a62d8-5339-42d8-a2be-ef3f7e3fcc3f.png" height="500" width="500">|
 
 ## PROJECT WORKING VIDEO:
-|<img src="https://user-
-images.githubusercontent.com/120110479/223114336-9cf451fd-26fd-43df-a35e-efcfc26bd344.mp4.png" height="500" width="500">|
+
+https://user-images.githubusercontent.com/120110479/223117546-825d1afd-5938-494e-b7c9-081df4a27185.mp4
+
+
 
 
 
